@@ -141,7 +141,7 @@ export function processSteps() {
     { t: 'Комфортне лікування', d: 'Сучасна анестезія та обладнання KaVo — лікування ефективне, комфортне й безболісне.' },
   ];
   return `<ol class="steps">
-  ${steps.map((s, i) => `<li class="steps__item reveal" style="--d:${i * 80}ms"><span class="steps__num">${i + 1}</span><h3 class="steps__title">${s.t}</h3><p class="steps__text">${s.d}</p></li>`).join('')}
+  ${steps.map((s, i) => `<li class="steps__item reveal" style="--d:${i * 80}ms"><span class="steps__num">${String(i + 1).padStart(2, '0')}</span><h3 class="steps__title">${s.t}</h3><p class="steps__text">${s.d}</p></li>`).join('')}
 </ol>`;
 }
 

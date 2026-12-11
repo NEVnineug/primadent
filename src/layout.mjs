@@ -59,7 +59,7 @@ export function head({ title, description, canonical, image = 'og-image.jpg', ex
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canon}">
-<meta name="theme-color" content="#1e1e1e">
+<meta name="theme-color" content="#f5f3f0">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="ПрімаДент">
@@ -71,8 +71,7 @@ export function head({ title, description, canonical, image = 'og-image.jpg', ex
 <link rel="icon" href="${asset('img/favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="${asset('img/favicon-32.png')}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${asset('img/apple-touch-icon.png')}">
-<link rel="preload" href="${asset('fonts/ubuntu-cyrillic-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${asset('fonts/ubuntu-cyrillic-700-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${asset('fonts/onest-cyrillic-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset('css/main.css')}?v=__V__">
 <script defer src="${asset('js/main.js')}?v=__V__"></script>
 ${jsonLd()}${extraLd}
@@ -104,8 +103,7 @@ export function header() {
 <header class="header" data-header>
   <div class="header__bar container">
     <a class="header__logo" href="${url('')}" aria-label="ПрімаДент — на головну">
-      <img class="logo logo--light" src="${asset('img/logo-white.svg')}" width="190" height="30" alt="ПрімаДент">
-      <img class="logo logo--dark" src="${asset('img/logo-dark.svg')}" width="190" height="30" alt="" aria-hidden="true">
+      <img class="logo" src="${asset('img/logo-dark.svg')}" width="190" height="30" alt="ПрімаДент">
     </a>
     <nav class="nav" aria-label="Головне меню">
       <ul class="nav__list">
@@ -303,7 +301,7 @@ export function footer() {
   </div>
   <div class="footer__grid container">
     <div class="footer__brand">
-      <img src="${asset('img/logo-white.svg')}" width="190" height="30" alt="ПрімаДент" loading="lazy">
+      <img src="${asset('img/logo-dark.svg')}" width="190" height="30" alt="ПрімаДент" loading="lazy">
       <p>Терапевтична, хірургічна, ортодонтична, ортопедична та дитяча стоматологія у Львові.</p>
       <div class="footer__social">
         <a href="${clinic.instagram}" target="_blank" rel="noopener" aria-label="Instagram ПрімаДент">${icon.instagram}</a>

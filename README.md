@@ -19,7 +19,7 @@ npm run serve   # http://localhost:8080
 | `src/pages/` | Шаблони сторінок (головна, послуги, ціни, лікарі, про клініку, відгуки, контакти, 3D-тур, службові) |
 | `src/layout.mjs`, `src/components.mjs` | Шапка, мега-меню, мобільне меню, футер, форми, модальні вікна, повторювані блоки |
 | `src/assets/` | `main.css` (дизайн-система) і `main.js` (вся інтерактивність, без бібліотек) |
-| `src/static/` | Шрифти (Ubuntu, Playfair Display — self-hosted), логотипи SVG, фавікони, `send.php` |
+| `src/static/` | Шрифт Onest (variable, self-hosted), логотипи SVG, фавікони, `send.php` |
 | `scripts/images.py` | Конвеєр зображень: оригінали → адаптивні WebP + маніфест |
 | `docs/` | Згенерований сайт (готовий до публікації як є) |
 

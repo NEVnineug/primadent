@@ -35,7 +35,6 @@ export function home() {
   const totalPrices = prices.reduce((n, c) => n + c.items.length, 0);
   const body = `
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero__lines" aria-hidden="true"></div>
   <div class="hero__inner container">
     <div class="hero__text">
       ${eyebrow('Клініка сімейної стоматології · Львів', 'eyebrow--light')}
@@ -51,6 +50,7 @@ export function home() {
       </ul>
     </div>
     <div class="hero__media">
+      <span class="hero__chip">${icon.spark}3D-діагностика прямо в клініці</span>
       <figure class="bracket-frame hero__photo">
         ${img('team', { alt: 'Команда клініки сімейної стоматології ПрімаДент', sizes: '(min-width: 1024px) 52vw, 100vw', eager: true, pos: '30% 40%' })}
       </figure>
@@ -162,7 +162,7 @@ export function home() {
   <div class="container container--rail">${reviewsRail(reviews)}</div>
 </section>
 
-<section class="section section--dark tech-home" aria-labelledby="tech-title">
+<section class="section tech-home" aria-labelledby="tech-title">
   <div class="container tech-home__inner">
     <div class="tech-home__text">
       ${eyebrow('Технології', 'eyebrow--light')}
@@ -183,7 +183,7 @@ export function home() {
   </div>
 </section>
 
-<section class="section cases-home" aria-labelledby="cases-title">
+<section class="section section--mist cases-home" aria-labelledby="cases-title">
   <div class="container">
     ${sectionHead({
       kicker: 'Роботи наших лікарів',
@@ -195,7 +195,7 @@ export function home() {
   </div>
 </section>
 
-<section class="section section--mist family" aria-labelledby="family-title">
+<section class="section family" aria-labelledby="family-title">
   <div class="container family__inner">
     <div class="family__media">
       <figure class="bracket-frame bracket-frame--right">${img('kids-1', { alt: 'Прийом у дитячого стоматолога в ПрімаДент', sizes: '(min-width: 1024px) 40vw, 100vw' })}</figure>
@@ -217,7 +217,7 @@ export function home() {
   </div>
 </section>
 
-<section class="section prices-home" aria-labelledby="prices-title">
+<section class="section section--mist prices-home" aria-labelledby="prices-title">
   <div class="container prices-home__inner">
     <div>
       ${eyebrow('Ціни')}
@@ -229,15 +229,15 @@ export function home() {
   </div>
 </section>
 
-<section class="section section--flush tour-home" aria-labelledby="tour-title">
-  <a class="tour-home__link" href="${url('3d-tur/')}">
+<section class="section tour-home" aria-labelledby="tour-title">
+  <div class="container"><a class="tour-home__link" href="${url('3d-tur/')}">
     ${img('stairs-top', { alt: '', sizes: '100vw', cls: 'tour-home__bg' })}
-    <span class="tour-home__content container">
+    <span class="tour-home__content">
       ${eyebrow('3D-тур', 'eyebrow--light')}
       <span class="tour-home__title" id="tour-title">Загляньте до клініки ще до візиту</span>
       <span class="tour-home__btn">${icon.cube} Відкрити 3D-тур ${icon.arrow}</span>
     </span>
-  </a>
+  </a></div>
 </section>
 
 ${bookingSection({ title: 'Запишіться на прийом — <em>це займе хвилину</em>' })}
