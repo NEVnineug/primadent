@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.log
+# Original full-size photos used by scripts/images.py (not committed)
+raw/

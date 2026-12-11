@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /success/
+Disallow: /send.php
+
+Sitemap: https://primadent.com.ua/sitemap.xml

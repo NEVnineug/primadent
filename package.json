@@ -1,0 +1,11 @@
+{
+  "name": "primadent-site",
+  "private": true,
+  "type": "module",
+  "description": "PrimaDent — static website (primadent.com.ua redesign)",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "images": "python3 scripts/images.py ../raw docs/assets/img src/data/images.json",
+    "serve": "python3 -m http.server 8080 --directory docs"
+  }
+}
